@@ -1,0 +1,23 @@
+# Reduce Cursor indexing pressure for this large repository.
+# These paths are either generated outputs, vendored code, docs,
+# or large test assets that are rarely needed for day-to-day edits.
+be/build/**
+be/build_Release/**
+be/output/**
+be/ut_build/**
+be/ut_build_ASAN/**
+be/src/gen_cpp/**
+be/src/thirdparty/**
+docs/**
+thirdparty/**
+gensrc/build/**
+fe/**/target/**
+contrib/**/target/**
+build/**
+output/**
+test/common/data/**
+**/.git/**
+**/.idea/**
+**/.gradle/**
+**/.cache/**
+**/node_modules/**
